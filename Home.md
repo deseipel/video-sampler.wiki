@@ -28,6 +28,8 @@ At the top, you'll see options for the web browser
 
 
 ## Usage
+You'll probably need to setup the MIDI, Audio first.  Then probably hit Reset just to clear it.
+
 Note:  the banks have to be OFF for the browser to respond to clicks/input.
 * select the type of video you want (browser, (local) file or screen)
 * make sure all the banks are set to OFF
